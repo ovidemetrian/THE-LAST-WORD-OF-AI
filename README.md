@@ -6,5 +6,5 @@ A pocket comedy PWA in three modes:
 - **Director's Cut:** famous movie lines run through the four gates, plus orders from the director's chair. Lights, camera, verify.
 - **Neogrammar mode:** the AI gives answer-shaped non-answers; you cross-examine it with the 25 Neogrammar questions through the four gates, Meh, But, Aha, Pám Pám, until you get one real answer: "I do not know. Here is how we can check."
 
-Lumină, nu vrăjeală.
-Concept & design: Ovi Demetrian
+*Lumină, nu vrăjală.* (Light, not trickery, not deception.)
+Design by Ovi Demetrian
