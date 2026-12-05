@@ -8,3 +8,6 @@ A pocket comedy PWA in three modes:
 
 *Lumină, nu vrăjală.* (Light, not trickery, not deception.)
 Design by Ovi Demetrian
+
+## License
+© 2026 Ovidiu Demetrian (Ovi) / Media Content Delivery LLC. All rights reserved. See [LICENSE](LICENSE). No reuse, redistribution or AI training without written permission.
