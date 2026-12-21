@@ -169,7 +169,7 @@ function neo(g){np++;const qs=G[g];$('nme').textContent=qs[Math.random()*qs.leng
  if(np>=8){$('ntot').textContent=nn;setTimeout(()=>go(5),900);return}
  const d=DODGE[g];setTimeout(()=>aiSay(d[Math.random()*d.length|0]),500)}
 // Director's Cut
-const GC={Meh:'#e8402a',But:'#ffd23a',Aha:'#3a6dff','Pám Pám':'#2fbf71',Law:'#ffb347',Director:'#ffffff'};
+const GC={Meh:'#e8402a',But:'#ffd23a',Aha:'#3a6dff','Pám Pám':'#2fbf71',Law:'#ffb347',Director:'#ffffff',Last:'#ffd27a'};
 const CUT=[
 ["Sudden Impact","Go ahead, make my day.","Go ahead, cite your source.","Meh"],
 ["Star Wars","May the Force be with you.","May the source be with you.","Meh"],
@@ -189,14 +189,15 @@ const CUT=[
 ["Director's chair","","Quiet on set. The human is thinking.","Director"],
 ["Director's chair","","Break a leg, but not the truth.","Director"],
 ["The Boycott","Time to declaude.","Time to de-code. Say it with a Romanian accent: \"de Claude\" is just \"the code\".","Aha"],
-["Gone with the Wind","Frankly, my dear, I don't give a damn.","Frankly, my dear, I don't know.","Pám Pám"]];
-const GL={Meh:'MEH · SOURCE',But:'BUT · DOUBT',Aha:'AHA · CLARITY','Pám Pám':'PÁM PÁM · THE REAL ANSWER',Law:'TEN LAWS',Director:'FROM THE DIRECTOR'};
+["Gone with the Wind","Frankly, my dear, I don't give a damn.","Frankly, my dear, I don't know.","Pám Pám"],
+["The Last Word","","The machine will never get tired. It will never be embarrassed. It will never pay for being wrong. So stop asking it to be honest and start making it prove it. No receipt, no decision. Everything else is a very expensive autocomplete with a stock ticker.","Last"]];
+const GL={Meh:'MEH · SOURCE',But:'BUT · DOUBT',Aha:'AHA · CLARITY','Pám Pám':'PÁM PÁM · THE REAL ANSWER',Law:'TEN LAWS',Director:'FROM THE DIRECTOR',Last:'THE LAST WORD OF AI'};
 let ti=0;
 function cutStart(){ti=0;showTake();go(6)}
-function showTake(){const c=CUT[ti];$('tk').textContent='🎬 TAKE '+(ti+1)+' · '+c[0].toUpperCase();
+function showTake(){const c=CUT[ti];$('rx').style.fontSize='';$('tk').textContent='🎬 TAKE '+(ti+1)+' · '+c[0].toUpperCase();
  $('og').textContent=c[1]?'"'+c[1]+'"':'';$('rx').textContent=c[1]?'':'🎬';$('rx').className='remix'+(c[1]?'':' clap');$('pl').innerHTML='';
  $('cb').innerHTML='<button class="red" onclick="action()">Action!</button>'}
-function action(){const c=CUT[ti];$('rx').className='remix';$('rx').textContent=c[2];
+function action(){const c=CUT[ti];$('rx').className='remix';$('rx').textContent=c[2];$('rx').style.fontSize=c[2].length>120?'min(4.2vw,4.2vh)':'';
  $('pl').innerHTML='<span class="pill" style="background:'+GC[c[3]]+'">'+GL[c[3]]+'</span>';
  $('cb').innerHTML=ti<CUT.length-1?'<button class="blue" onclick="ti++;showTake()">Cut! Next take</button>':'<button onclick="wrap()">That\'s a wrap</button>'}
 function wrap(){$('tk').textContent='🎬 THAT\'S A WRAP';$('og').textContent='';$('rx').className='remix';
