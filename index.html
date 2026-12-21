@@ -85,6 +85,7 @@ animation:glow 2.4s ease-in-out infinite}
  <section class="page" id="p2">
   <div class="big">?</div>
   <h1 style="font-size:min(6vw,6vh);margin-top:4%">The last word of AI<br>is always a question.</h1>
+  <p class="s" style="color:#ffd27a;opacity:1;font-size:min(3.4vw,3.4vh)">The human's last word: the machine will never get tired, never be embarrassed, never pay for being wrong. So stop asking it to be honest and start making it prove it. No receipt, no decision. Everything else is a very expensive autocomplete with a stock ticker.</p>
   <p class="s">Law Seven: Do not start what you already know will loop.<br>Law Six: Laugh anyway.</p>
   <div class="row"><button onclick="reset()">Want me to start again?</button></div>
  </section>
@@ -169,7 +170,7 @@ function neo(g){np++;const qs=G[g];$('nme').textContent=qs[Math.random()*qs.leng
  if(np>=8){$('ntot').textContent=nn;setTimeout(()=>go(5),900);return}
  const d=DODGE[g];setTimeout(()=>aiSay(d[Math.random()*d.length|0]),500)}
 // Director's Cut
-const GC={Meh:'#e8402a',But:'#ffd23a',Aha:'#3a6dff','Pám Pám':'#2fbf71',Law:'#ffb347',Director:'#ffffff',Last:'#ffd27a'};
+const GC={Meh:'#e8402a',But:'#ffd23a',Aha:'#3a6dff','Pám Pám':'#2fbf71',Law:'#ffb347',Director:'#ffffff'};
 const CUT=[
 ["Sudden Impact","Go ahead, make my day.","Go ahead, cite your source.","Meh"],
 ["Star Wars","May the Force be with you.","May the source be with you.","Meh"],
@@ -189,9 +190,8 @@ const CUT=[
 ["Director's chair","","Quiet on set. The human is thinking.","Director"],
 ["Director's chair","","Break a leg, but not the truth.","Director"],
 ["The Boycott","Time to declaude.","Time to de-code. Say it with a Romanian accent: \"de Claude\" is just \"the code\".","Aha"],
-["Gone with the Wind","Frankly, my dear, I don't give a damn.","Frankly, my dear, I don't know.","Pám Pám"],
-["The Last Word","","The machine will never get tired. It will never be embarrassed. It will never pay for being wrong. So stop asking it to be honest and start making it prove it. No receipt, no decision. Everything else is a very expensive autocomplete with a stock ticker.","Last"]];
-const GL={Meh:'MEH · SOURCE',But:'BUT · DOUBT',Aha:'AHA · CLARITY','Pám Pám':'PÁM PÁM · THE REAL ANSWER',Law:'TEN LAWS',Director:'FROM THE DIRECTOR',Last:'THE LAST WORD OF AI'};
+["Gone with the Wind","Frankly, my dear, I don't give a damn.","Frankly, my dear, I don't know.","Pám Pám"]];
+const GL={Meh:'MEH · SOURCE',But:'BUT · DOUBT',Aha:'AHA · CLARITY','Pám Pám':'PÁM PÁM · THE REAL ANSWER',Law:'TEN LAWS',Director:'FROM THE DIRECTOR'};
 let ti=0;
 function cutStart(){ti=0;showTake();go(6)}
 function showTake(){const c=CUT[ti];$('rx').style.fontSize='';$('tk').textContent='🎬 TAKE '+(ti+1)+' · '+c[0].toUpperCase();
