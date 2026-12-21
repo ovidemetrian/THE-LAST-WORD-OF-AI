@@ -83,11 +83,10 @@ animation:glow 2.4s ease-in-out infinite}
  </section>
 
  <section class="page" id="p2">
-  <div class="big" style="font-size:min(16vw,16vh)">?</div>
-  <h1 style="font-size:min(5vw,5vh);margin-top:2%">The last word of AI<br>is always a question.</h1>
-  <p class="s" style="color:#ffd27a;opacity:1;font-size:min(3.2vw,3.2vh);margin-top:3%">The human's last word: the machine will never get tired, never be embarrassed, never pay for being wrong. So stop asking it to be honest and start making it prove it. No receipt, no decision. Everything else is a very expensive autocomplete with a stock ticker.</p>
-  <p class="s" style="font-size:min(3vw,3vh);margin-top:3%">Law Seven: Do not start what you already know will loop.<br>Law Six: Laugh anyway.</p>
-  <div class="row" style="margin-top:4%"><button onclick="reset()">Want me to start again?</button></div>
+  <div class="big">?</div>
+  <h1 style="font-size:min(6vw,6vh);margin-top:4%">The last word of AI<br>is always a question.</h1>
+  <p class="s">Law Seven: Do not start what you already know will loop.<br>Law Six: Laugh anyway.</p>
+  <div class="row"><button onclick="reset()">Want me to start again?</button></div>
  </section>
 
  <section class="page" id="p4">
@@ -194,10 +193,10 @@ const CUT=[
 const GL={Meh:'MEH · SOURCE',But:'BUT · DOUBT',Aha:'AHA · CLARITY','Pám Pám':'PÁM PÁM · THE REAL ANSWER',Law:'TEN LAWS',Director:'FROM THE DIRECTOR'};
 let ti=0;
 function cutStart(){ti=0;showTake();go(6)}
-function showTake(){const c=CUT[ti];$('rx').style.fontSize='';$('tk').textContent='🎬 TAKE '+(ti+1)+' · '+c[0].toUpperCase();
+function showTake(){const c=CUT[ti];$('tk').textContent='🎬 TAKE '+(ti+1)+' · '+c[0].toUpperCase();
  $('og').textContent=c[1]?'"'+c[1]+'"':'';$('rx').textContent=c[1]?'':'🎬';$('rx').className='remix'+(c[1]?'':' clap');$('pl').innerHTML='';
  $('cb').innerHTML='<button class="red" onclick="action()">Action!</button>'}
-function action(){const c=CUT[ti];$('rx').className='remix';$('rx').textContent=c[2];$('rx').style.fontSize=c[2].length>120?'min(4.2vw,4.2vh)':'';
+function action(){const c=CUT[ti];$('rx').className='remix';$('rx').textContent=c[2];
  $('pl').innerHTML='<span class="pill" style="background:'+GC[c[3]]+'">'+GL[c[3]]+'</span>';
  $('cb').innerHTML=ti<CUT.length-1?'<button class="blue" onclick="ti++;showTake()">Cut! Next take</button>':'<button onclick="wrap()">That\'s a wrap</button>'}
 function wrap(){$('tk').textContent='🎬 THAT\'S A WRAP';$('og').textContent='';$('rx').className='remix';
